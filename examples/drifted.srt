@@ -1,0 +1,15 @@
+1
+00:00:02,000 --> 00:00:05,000
+First line should appear at 00:00:01,000
+
+2
+00:00:30,000 --> 00:00:33,000
+Mid-track cue.
+
+3
+00:01:00,000 --> 00:01:03,000
+Should be 00:00:50,000 — slight drift.
+
+4
+00:02:00,000 --> 00:02:03,000
+Should be 00:01:39,000 — drift grows over time.
